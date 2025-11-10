@@ -2,7 +2,7 @@
 
 **`Analista de Dados`**
 
-Me chamo Lucas Arantes, tenho 21 anos, sou de São Paulo Capital e atualmente sou estudante de Data Science na FIAP. Sou apaixonado por tecnologia, com foco em dados e em transformar informações brutas em conhecimento acionável. Com uma base sólida em Python e SQL, aplico meus conhecimentos em projetos acadêmicos de Machine Learning, onde desenvolvo e valido modelos preditivos para solucionar problemas complexos.
+Me chamo Lucas Arantes, tenho 21 anos, sou de São Paulo Capital. Sou Cientista de Dados formado pela FIAP e sou apaixonado por tecnologia, com foco em dados e em transformar informações brutas em conhecimento acionável. Com uma base sólida em Python e SQL, aplico meus conhecimentos em projetos acadêmicos de Machine Learning, onde desenvolvo e valido modelos preditivos para solucionar problemas complexos.
 
 Ao longo da minha formação, venho ganhando experiência prática em todo o ciclo de vida dos dados — desde a coleta e tratamento até a modelagem e criação de visualizações impactantes. Estou constantemente aprofundando meus estudos em Business Intelligence (BI), arquitetura de dados e computação em nuvem, buscando as habilidades necessárias para construir soluções de ponta a ponta.
 
